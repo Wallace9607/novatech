@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recursos Humanos - NovaTech</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url(img/rh.jpeg);
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      background-size: cover;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Overlay escuro */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.2); /* Ajuste a opacidade aqui */
+      z-index: -1;
+    }
+
+    h1, h2, h3 {
+      color: #ffffff;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .role-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .role-details {
+      margin-bottom: 10px;
+    }
+
+    .back-btn {
+      background-color: #007bff;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+
+    .highlight {
+      background-color: #e6f7ff;
+      border-left: 5px solid #007bff;
+      padding: 15px;
+      margin-top: 20px;
+      border-radius: 8px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .projeto {
+      background: #f5f5f5;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: none; /* Escondido por padrão */
+    }
+
+    .toggle-btn {
+      background-color: #007bff;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-bottom: 10px;
+    }
+
+    .toggle-btn:hover {
+      background-color: #0056b3;
+    }
+
+  </style>
+</head>
+<body>
+  <a href="index.html" class="back-btn">Voltar para Início</a>
+  <h1>Setor de Recursos Humanos - NovaTech</h1>
+
+  <!-- Equipe RH -->
+<div class="card">
+  <div class="role-title">Ana Paula Mendes - Gerente de RH</div>
+  <div>Lidera a equipe de RH, desenvolve políticas de gestão de pessoas, supervisa recrutamento, desenvolvimento e clima organizacional.</div>
+</div>
+<div class="card">
+  <div class="role-title">Ricardo Silva - Analista de RH Sr. (Business Partner)</div>
+  <div>Responsável por apoiar áreas de negócio com estratégias de RH, avaliações de desempenho e planos de sucessão.</div>
+</div>
+<div class="card">
+  <div class="role-title">Mariana Costa - Analista de Recrutamento e Seleção</div>
+  <div>Conduz processos seletivos, entrevistas, testes e integração de novos colaboradores.</div>
+</div>
+<div class="card">
+  <div class="role-title">Lucas Ferreira - Analista de Desenvolvimento Humano</div>
+  <div>Cria e aplica treinamentos, coordena eventos de desenvolvimento e acompanha performance dos colaboradores.</div>
+</div>
+<div class="card">
+  <div class="role-title">Juliana Ribeiro - Assistente de Departamento Pessoal</div>
+  <div>Processa folha de pagamento, gerencia benefícios, controla ponto e apoia admissões e desligamentos.</div>
+</div>
+<div class="card">
+  <div class="role-title">Fernanda Alves - Auxiliar Administrativo de RH</div>
+  <div>Apoia rotinas administrativas, organização de documentos e atendimento aos colaboradores.</div>
+</div>
+
+ <!-- Projeto Atração e Seleção -->
+  <section>
+      <button class="toggle-btn" onclick="toggleSection('projeto-atracao')">Projeto de Atração e Seleção</button>
+      <div class="card" id="projeto-atracao" style="display:none;">
+        <p><strong>Objetivo:</strong> Melhorar a eficiência e qualidade do processo de recrutamento, reduzindo o tempo de contratação e aumentando a assertividade nos perfis contratados.</p>
+        <p><strong>Ações:</strong></p>
+        <ul>
+            <li><strong>Employer Branding (Marca Empregadora):</strong>
+              <ul>
+                <li>Campanhas em redes sociais destacando o ambiente de inovação e qualidade de vida.</li>
+                <li>Depoimentos de colaboradores (cases internos) sobre a jornada na NovaTech.</li>
+                <li>Parcerias com plataformas de avaliação de empresas (Glassdoor, LoveMondays).</li>
+              </ul>
+            </li>
+            
+            <li><strong>Parcerias Acadêmicas:</strong>
+              <ul>
+                <li>Programas de estágio com universidades de tecnologia.</li>
+                <li>Realização de Hackathons e Workshops em escolas técnicas.</li>
+              </ul>
+            </li>
+            
+            <li><strong>Banco de Talentos Interno:</strong>
+              <ul>
+                <li>Mapeamento de colaboradores com potencial de crescimento.</li>
+                <li>Reaproveitamento de candidatos de processos seletivos anteriores.</li>
+              </ul>
+            </li>
+            
+            <li><strong>Processos Seletivos Ágeis:</strong>
+              <ul>
+                <li>Digitalização total do processo (entrevistas online, testes automatizados).</li>
+                <li>Redução do tempo médio de contratação de 30 para 15 dias.</li>
+                <li>Painel de vagas no site atualizado em tempo real.</li>
+              </ul>
+            </li>
+            
+            <li><strong>Onboarding Humanizado:</strong>
+              <ul>
+                <li>Programa de boas-vindas com kit de integração.</li>
+                <li>Mentoria nos primeiros 90 dias.</li>
+                <li>Feedback contínuo no período de experiência.</li>
+              </ul>
+            </li>
+          </ul>
+        <p><strong>Responsável:</strong> Mariana Costa</p>
+      </div>
+
+      <!-- Proposta de Treinamento -->
+      <button class="toggle-btn" onclick="toggleSection('projeto-treinamento')">Proposta de Treinamento e Desenvolvimento</button>
+      <div class="card" id="projeto-treinamento" style="display:none;">
+        <h2>Proposta de Treinamento e Desenvolvimento</h2>
+        <p><strong>Objetivo:</strong> Desenvolver competências técnicas e comportamentais, alinhadas às necessidades estratégicas da NovaTech.</p>
+        <p><strong>Programas:</strong></p>
+          <ul>
+            <li><strong>Programa de Capacitação Técnica (Tech Up):</strong>
+              <ul>
+                <li>Cursos técnicos em desenvolvimento de software, metodologias ágeis, segurança da informação.</li>
+                <li>Parcerias com plataformas como Udemy, Alura e Coursera.</li>
+              </ul>
+            </li>
+
+            <li><strong>Programa de Desenvolvimento de Lideranças:</strong>
+              <ul>
+                <li>Workshops mensais sobre gestão de equipes, feedback, e tomada de decisão.</li>
+                <li>Coaching individual para líderes de primeira gestão.</li>
+              </ul>
+            </li>
+
+            <li><strong>Plano de Desenvolvimento Individual (PDI):</strong>
+              <ul>
+                <li>Mapeamento de competências por colaborador.</li>
+                <li>Reuniões trimestrais de alinhamento de evolução (RH + Líder + Colaborador).</li>
+              </ul>
+            </li>
+
+            <li><strong>Workshops de Soft Skills:</strong>
+              <ul>
+                <li>Comunicação assertiva.</li>
+                <li>Gestão de conflitos.</li>
+                <li>Inteligência emocional.</li>
+                <li>Inovação e criatividade.</li>
+              </ul>
+            </li>
+
+            <li><strong>Treinamento de Cultura Organizacional:</strong>
+              <ul>
+                <li>Imersão nos valores da NovaTech.</li>
+                <li>Vivências práticas (dinâmicas de grupo) para reforçar propósito e visão.</li>
+              </ul>
+            </li>
+          </ul>
+        <p><strong>Responsável:</strong> Lucas Ferreira</p>
+      </div>
+</section>
+
+
+  <div class="highlight">
+    <strong>Destaque: Ana Paula Mendes</strong>
+    <p>Ana Paula lidera a transformação cultural da empresa, promovendo um ambiente colaborativo e inovador. Sua experiência em gestão de pessoas é chave para a implantação dos novos programas de desenvolvimento e engajamento.</p>
+  </div>
+
+<script>
+  function toggleSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    if (section.style.display === "none" || section.style.display === "") {
+      section.style.display = "block";
+    } else {
+      section.style.display = "none";
+    }
+  }
+</script>
+</body>
+</html>
